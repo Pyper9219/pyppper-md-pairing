@@ -1,11 +1,13 @@
 {
-  "name": "vanguard-md",
+  "name": "pyppper-md",
   "version": "2.2.7",
-  "description": "VANGUARD MD — WhatsApp Multi-Session Bot powered by Baileys",
+  "description": "PYPPER MD — WhatsApp Multi-Session Bot powered by Baileys",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon index.js"
+    "dev": "nodemon index.js",
+    "pair": "node server.js",
+    "pair-dev": "PORT=5000 node server.js"
   },
   "dependencies": {
     "@whiskeysockets/baileys": "latest",
@@ -50,6 +52,7 @@
     "node-cache": "^5.1.2",
     "node-cron": "^3.0.3",
     "pdf-parse": "^2.4.5",
+    "pino": "^8.21.0",
     "pino": "^8.21.0",
     "qrcode": "^1.5.4",
     "ruhend-scraper": "^8.3.0",

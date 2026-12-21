@@ -1,12 +1,12 @@
 {
-  "name": "vanguard-md",
-  "description": "VANGUARD MD WhatsApp Bot",
-  "repository": "https://github.com/mradminblue/vanguardmd",
+  "name": "pyppper-md",
+  "description": "PYPPER MD WhatsApp Bot",
+  "repository": "https://github.com/Pyper9219/pypppermd",
   "stack": "heroku-24",
   "formation": { "web": { "quantity": 1, "size": "basic" } },
   "env": {
     "SESSION_ID": {
-      "description": "REQUIRED: Your VANGUARD-MD;;; session ID from the pair site",
+      "description": "REQUIRED: Your PYPPER-MD;;; session ID from the pair site",
       "value": "",
       "required": true
     },

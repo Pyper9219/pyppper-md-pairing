@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: vanguard-md
+    name: pyppper-md
     runtime: node
     plan: free
     buildCommand: npm install --legacy-peer-deps
