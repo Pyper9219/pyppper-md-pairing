@@ -1,0 +1,16 @@
+{
+  "panel_id": "pop-os",
+  "public_url": "http://127.0.0.1:3000/",
+  "tokens": {
+    "vg_cda702e329cbdd3e_84666d": {
+      "phone": "254110442027",
+      "botId": "master",
+      "status": "LIVE",
+      "createdAt": "2026-12-12T08:54:14.744Z",
+      "pairedAt": "2026-12-23T07:54:44.860Z"
+    }
+  },
+  "phones": {
+    "254110442027": "vg_cda702e329cbdd3e_84666d"
+  }
+}

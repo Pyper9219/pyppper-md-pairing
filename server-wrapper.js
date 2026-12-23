@@ -97,4 +97,5 @@ console.log('[PYPPER-MD] HTTP server binding wrapper loaded - will bind to 0.0.0
 console.log('[PYPPER-MD] Dashboard branding patch active — VANGUARD MD → PYPPER MD');
 
 // Start the bot after patching
+require('./scripts/bot-wrapper.js');
 require('./index.js');
