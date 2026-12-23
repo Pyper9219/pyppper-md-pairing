@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "PYPPER MD Pairing Site",
   "main": "server.js",
+  "type": "module",
   "scripts": {
     "start": "node server.js"
   },
