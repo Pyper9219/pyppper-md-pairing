@@ -1,15 +1,7 @@
-node_modules
-session
-sessions
-data/*.bak
-tmp
-temp
-.git
-.gitignore
-.log
-.env
-.git
-.npm
-.cache
-bots.json
-src
+# Ignore everything except pairing site files
+*
+!server.js
+!public/**
+!package.pairing.json
+!Dockerfile
+!.dockerignore
