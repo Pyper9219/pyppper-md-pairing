@@ -6,7 +6,7 @@ WORKDIR /app
 # Copy pairing package files
 COPY package.pairing.json package.json
 
-# Install only pairing dependencies
+# Install only pairing dependencies (v2 - force rebuild)
 RUN npm install --omit=dev --legacy-peer-deps
 
 # Production stage
