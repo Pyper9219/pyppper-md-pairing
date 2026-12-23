@@ -5,10 +5,9 @@ WORKDIR /app
 
 # Copy pairing package files
 COPY package.pairing.json package.json
-COPY package-lock.json* ./
 
 # Install only pairing dependencies
-RUN npm ci --omit=dev --legacy-peer-deps
+RUN npm install --omit=dev --legacy-peer-deps
 
 # Production stage
 FROM node:20.18.0-alpine

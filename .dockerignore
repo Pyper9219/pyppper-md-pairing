@@ -3,5 +3,6 @@
 !server.js
 !public/**
 !package.pairing.json
+!package-lock.json
 !Dockerfile
 !.dockerignore
