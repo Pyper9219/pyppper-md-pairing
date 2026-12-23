@@ -1,8 +1,8 @@
-import express from 'express';
-import path from 'path';
-import { fileURLToPath } from 'url';
-import { makeWASocket, useMultiFileAuthState, DisconnectReason } from '@whiskeysockets/baileys';
-import pino from 'pino';
+const express = require('express');
+const path = require('path');
+const { fileURLToPath } = require('url');
+const { makeWASocket, useMultiFileAuthState, DisconnectReason } = require('@whiskeysockets/baileys');
+const pino = require('pino');
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
